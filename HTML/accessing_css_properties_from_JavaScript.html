@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accessing CSS Properties</title>
+    <script src="/Full-Stack_Development_Journey/JavaScript/functions.js"></script>
+  </head>
+  <body>
+    <div id="object">Div Object</div>
+
+    <script>
+      //   alert("hello");
+      const o = style("#object");
+      o.border = "solid 1px red";
+      o.width = "100px";
+      o.height = "100px";
+      o.background = "#eee";
+      o.color = "blue";
+      o.fontSize = "15pt";
+      o.fontFamily = "Helvetica";
+      o.fontStyle = "italic";
+    </script>
+  </body>
+</html>
